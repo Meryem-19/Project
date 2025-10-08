@@ -1,0 +1,100 @@
+body{
+    font-family: monospace;
+    font-size: 20px ;
+    font-weight: 550;
+    
+}
+
+article{
+display: flex;
+justify-content: space-around
+
+}
+
+.left{
+    width: 400px;
+    height: 300px;
+    background-color: rgba(2, 58, 34, 0.836);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    padding-bottom: 40px;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+.bi, .tips, .people{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 8px
+}
+input{
+    width: 450px;
+    height: 35px;
+    background-color: rgba(54, 141, 105, 0.24);
+    border: none;
+    border-radius: 5px;
+}
+.Ci, .di, .qu, .vin, .ciq, .cu{
+    width: 145px;
+    height: 32px;
+    color: white;
+     background-color: rgba(2, 58, 34, 0.836);
+    font-weight: 600;
+    font-size:17px;
+    border: none;
+    border-radius: 5px;
+
+}
+.num{
+   display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.cu{
+     background-color: rgba(54, 141, 105, 0.212);
+    color: rgba(2, 58, 34, 0.836)
+}
+h3{
+    font-size:19px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 0px;
+}
+p{
+    margin-top: 3px;
+    font-size: 14px;
+    color: gray;
+}
+h1{
+    font-size: 50px;
+    color: rgb(8, 236, 77);
+}
+.amount, .total{
+display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.reset{
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+    background-color:rgba(21, 180, 111, 0.308) ;
+    color: white;
+    border: none;
+}
+.re{
+    display: flex;
+    margin-top: 3
+    0px;
+    
+}
+
+    
+
